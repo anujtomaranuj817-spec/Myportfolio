@@ -1,0 +1,123 @@
+/* GLOBAL */
+
+body{
+margin:0;
+padding:0;
+font-family: Arial, Helvetica, sans-serif;
+color:#333;
+}
+
+/* HERO SLIDER */
+
+.slider-img{
+width:100%;
+height:520px;
+object-fit:cover;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+text-align:center;
+font-size:32px;
+font-weight:600;
+margin-bottom:30px;
+color:#2c2c2c;
+}
+
+/* ABOUT SECTION */
+
+.about{
+padding:60px 0;
+background:#ffffff;
+}
+
+.about p{
+font-size:16px;
+line-height:1.8;
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+/* SERVICES */
+
+.services{
+background:#f7f7f7;
+padding:60px 0;
+}
+
+.service-card{
+background:#fff;
+padding:30px;
+text-align:center;
+border-radius:5px;
+transition:0.3s;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.service-card:hover{
+transform:translateY(-8px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.service-card h5{
+margin-bottom:15px;
+font-weight:600;
+}
+
+.service-card p{
+font-size:14px;
+color:#666;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:60px 0;
+background:#fff;
+}
+
+.product-list{
+max-width:700px;
+margin:auto;
+}
+
+.product-list li{
+padding:12px 20px;
+border-bottom:1px solid #eee;
+font-size:15px;
+}
+
+/* CLIENTS */
+
+.clients{
+background:#f7f7f7;
+padding:60px 0;
+text-align:center;
+}
+
+.client-logo{
+height:60px;
+margin:20px;
+opacity:0.8;
+transition:0.3s;
+}
+
+.client-logo:hover{
+opacity:1;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.slider-img{
+height:300px;
+}
+
+.section-title{
+font-size:24px;
+}
+
+}

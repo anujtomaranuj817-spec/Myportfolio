@@ -1,0 +1,26 @@
+.about-container{
+width:80%;
+margin:auto;
+padding:40px 0;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.about-section h2,
+.career-section h2{
+font-size:30px;
+margin-bottom:20px;
+color:#333;
+}
+
+.career-section h3{
+margin-top:20px;
+font-size:22px;
+}
+
+.about-section p,
+.career-section p{
+font-size:15px;
+line-height:1.8;
+margin-bottom:15px;
+color:#555;
+}
